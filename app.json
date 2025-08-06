@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Todo Task Management",
+    "slug": "todo-task-management",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "automatic",
+    "notification": {
+      "icon": "./assets/images/icon.png",
+      "color": "#000000",
+      "sounds": ["default", "notification.wav"]
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.todoapp.taskmanagement",
+      "googleServicesFile": "./GoogleService-Info.plist"
+    },
+    "android": {
+      "package": "com.todoapp.taskmanagement",
+      "useNextNotificationsApi": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {},
+    "scheme": "todo-app",
+    "plugins": [
+      "expo-web-browser",
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.97224517277-p29fq0ecf0455tnj427ealqvf8kq8q32"
+        }
+      ]
+    ]
+  }
+}
